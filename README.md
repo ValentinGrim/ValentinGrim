@@ -12,7 +12,8 @@ In my own time, I take *Final Fantasy* save and data files apart and build Rust 
 
 ## How I use AI
 
-I build my Rust projects with AI agents. I set the direction, review the code and test the results in game. My agents sign their commits, I ensure that they do the work as intended.
+I build my Rust projects with AI agents. I set the direction, review the code and test the results in game.  
+My agents sign their commits and I ensure that they do the work as intended.
 
 ## Tools I work with
 
